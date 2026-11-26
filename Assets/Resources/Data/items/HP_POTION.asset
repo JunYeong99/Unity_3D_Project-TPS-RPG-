@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e21ae0572e762794e9b1d993381222ec, type: 3}
+  m_Name: HP_POTION
+  m_EditorClassIdentifier: Assembly-CSharp::ItemDefinition
+  itemKey: HP_POTION
+  displayName: "HP \uD3EC\uC158"
+  description: "HP\uB97C 30 \uD68C\uBCF5\uD569\uB2C8\uB2E4. \uC0AC\uC6A9 \uD6C4 10\uCD08\uAC04
+    \uC7AC\uC0AC\uC6A9\uD560 \uC218 \uC5C6\uC2B5\uB2C8\uB2E4."
+  type: 1
+  healAmount: 30
+  cooldown: 10
+  icon: {fileID: 0}

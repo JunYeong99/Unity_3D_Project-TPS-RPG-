@@ -1,0 +1,2 @@
+Key,Name,Type,HealAmount,Cooldown,Description
+HP_POTION,HP 포션,Consumable,30,10,HP를 30 회복합니다. 사용 후 10초간 재사용할 수 없습니다.
